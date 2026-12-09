@@ -4,11 +4,12 @@
 
 <h3> 👨🏻‍💻 &nbsp;About Me </h3>
 
-- 🎓 &nbsp; Currently a Associate Research Fellow at Applied Artificial Intelligence Initiative (A2I2), Australlia
+- 🎓 &nbsp; Currently a DUPRF Research Fellow at Applied Artificial Intelligence Initiative (A2I2), Australlia
 - 🌐 &nbsp; I am open for collaboration on LLMs (Post-training methods, Alignment Learning & Steering), Time Series (Foundational models & Editing methods). Dont hesitate to ping me on [LinkedIn](https://www.linkedin.com/in/vandaido/)
 
 <h3> 🤓 UPDATES </h3>
 
+- [Nov 26]: I was promoted to DUPRF Research Fellow at A2I2
 - [Sep 26]: Siuuu. 1 paper accepted at NeurIPS [(paper)](https://openreview.net/forum?id=DRNgEw9MBD#discussion), and another at TMLR. I also received my PhD degree at graduation ceremony this month. What a journey it has been!
 - [May 26]: 1 paper accepted at ICML (core rank A*) - [ICML 2026](https://icml.cc)
 - [Apr 26]: 1 paper accepted at ACL (core rank A*) - [ACL 2026](https://2026.aclweb.org)
